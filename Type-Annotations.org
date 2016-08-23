@@ -1,11 +1,14 @@
+Type annotations are normal annotations. 
+The following is a proposed syntax for types.
+
 * Atomic Types
 ** numeric 
 - can be specified as `num' or `numeric'.
 - Example:
 #+BEGIN_QUOTE
-x @:num <- 34
+x @:numeric <- 34
 
-x @| numeric |@ <- 45
+x @| num |@ <- 45
 #+END_QUOTE
 
 ** integer
@@ -21,9 +24,9 @@ x @| integer |@ <- 45L
 - can be specified as `bool' or `logical'.
 - Example:
 #+BEGIN_QUOTE
-x @:bool <- TRUE
+x @:logical <- TRUE
 
-x @| logical |@ <- FALSE
+x @| bool |@ <- FALSE
 #+END_QUOTE
 
 ** character
@@ -39,9 +42,9 @@ x @| character |@ <- ""
 - can be specified as 'cplx` or `complex'.
 - Example:
 #+BEGIN_QUOTE
-x @:cplx <- 1 + 2i
+x @:complex <- 1 + 2i
 
-x @| complex |@ <- sqrt(-1 + 0i)
+x @| cplx |@ <- sqrt(-1 + 0i)
 #+END_QUOTE
 
 ** void
