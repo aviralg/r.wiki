@@ -1,1 +1,1 @@
-Welcome to the r wiki!
+Please click on the sidebar links to read about the respective topics.
