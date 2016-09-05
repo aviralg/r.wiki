@@ -6,7 +6,7 @@ Annotations are syntactic metadata. They provide information that is not part of
 
 There are two ways to specify annotations. The second form is a superset of the first form. Since its delimited, it can accept a greater variety of annotations without confusing the parser.
 
-### `@:<annotation>`
+### 1. `@:<annotation>`
 
 This form is restricted. So far, it can only accept datatypes. 
 
@@ -55,7 +55,7 @@ This form is restricted. So far, it can only accept datatypes.
 
      - x @:{num[10], float[10]} = list(numeric(10), character(10))
      
-### `@| <annotation> |@`
+### 2. `@| <annotation> |@`
 
 This form is quite general. It can accept both datatypes and arbitrary R expressions.
 
