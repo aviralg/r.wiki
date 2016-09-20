@@ -10,7 +10,7 @@ f @:deprecated <- function(w)  {
 }
 ```
 
-Now whenever w is used, a deprecated warning can be raised.
+Now whenever `f` is used, a deprecated warning can be raised.
 It can also be used to suppress warnings in a function -
 
 ``` R
@@ -343,3 +343,4 @@ This is of course very crude and syntactically not valid, but one could think of
 6. [Annotations-Scala Documentation](http://docs.scala-lang.org/tutorials/tour/annotations.html)
 7. [Annotations-Java Documentation](https://docs.oracle.com/javase/tutorial/java/annotations/index.html)
 8. [Testing-Pyret Documentation](https://www.pyret.org/docs/latest/testing.html)
+9. [Programming in Scala-Annotations](http://www.artima.com/pins1ed/annotations.html)
