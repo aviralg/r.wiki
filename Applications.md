@@ -1,5 +1,3 @@
-## Applications
-
 Annotations can be useful for the following applications.
 
 ### 1. Warnings
